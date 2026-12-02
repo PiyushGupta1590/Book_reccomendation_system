@@ -1,0 +1,12 @@
+pandas
+numpy
+tqdm
+kagglehub
+torch
+transformers
+sentence-transformers
+langchain-core
+langchain-chroma
+langchain-huggingface
+gradio
+pillow

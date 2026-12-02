@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Generated artifacts
+books_cleaned.csv
+books_with_categories.csv
+books_with_emotions.csv
+chroma_db/
+cover-not-found.jpg
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
